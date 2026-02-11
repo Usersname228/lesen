@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Урок · Путешествие капельки</title>
+    <!-- Подключаем шрифт для красоты -->
+    <!--<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">-->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(145deg, #b3e5fc 0%, #e1f5fe 100%);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            max-width: 1000px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 60px 60px 40px 40px;
+            box-shadow: 0 20px 40px rgba(0,30,50,0.15);
+            padding: 30px 30px 40px;
+            border: 2px solid white;
+        }
+
+        h1 {
+            font-size: 2.7rem;
+            font-weight: 700;
+            color: #01579b;
+            text-shadow: 3px 3px 0 #fff9c4;
+            letter-spacing: -1px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+            h1 span {
+                font-size: 3.5rem;
+            }
+
+        .sub {
+            background: #80deea;
+            color: #002f4b;
+            display: inline-block;
+            padding: 10px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            border: 2px dashed #fff;
+            box-shadow: 0 5px 0 #00838f;
+        }
+
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 15px;
+            margin: 30px 0 20px;
+        }
+
+        .step-item {
+            background: white;
+            flex: 1 1 160px;
+            border-radius: 50px 50px 30px 30px;
+            padding: 25px 15px;
+            text-align: center;
+            box-shadow: 0 12px 0 #bfd8e6, 0 10px 20px rgba(0,0,0,0.1);
+            border: 3px solid #f0f8ff;
+            transition: transform 0.2s;
+        }
+
+            .step-item:hover {
+                transform: translateY(-5px);
+            }
+
+        .emoji-big {
+            font-size: 4rem;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .step-title {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #0d3b4c;
+            background: #fff3e0;
+            border-radius: 40px;
+            padding: 5px 10px;
+            display: inline-block;
+            margin-bottom: 10px;
+            border: 2px solid #ffe082;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #1a3e4c;
+            font-weight: 600;
+        }
+
+        .fact-box {
+            background: #fff9c4;
+            border-radius: 30px;
+            padding: 18px 25px;
+            margin: 25px 0 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border: 4px solid #ffb74d;
+            color: #3e2723;
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+            .fact-box span {
+                font-size: 2.8rem;
+            }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 25px;
+            color: #006064;
+        }
+
+        .btn {
+            background: #ffb74d;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #004d40;
+            border-bottom: 8px solid #ff8a65;
+            transition: 0.05s linear;
+            cursor: pointer;
+            border: 3px solid #ffe0b2;
+        }
+
+            .btn:active {
+                border-bottom-width: 3px;
+                transform: translateY(5px);
+            }
+
+            .btn:hover {
+                background: #ffa726;
+            }
+
+        .footer p {
+            font-size: 1.2rem;
+            background: #b2ebf2;
+            padding: 10px 20px;
+            border-radius: 40px;
+        }
+        /* капельки украшения */
+        .droplet {
+            position: fixed;
+            font-size: 2rem;
+            user-select: none;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        @media (max-width: 700px) {
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- просто фоновые капельки для атмосферы -->
+    <div class="droplet" style="top: 5%; left: 3%; opacity: 0.2;">💧</div>
+    <div class="droplet" style="top: 15%; right: 6%; opacity: 0.2; font-size: 4rem;">💧</div>
+    <div class="droplet" style="bottom: 10%; left: 10%; opacity: 0.15; font-size: 5rem;">💧</div>
+    <div class="droplet" style="bottom: 20%; right: 15%; opacity: 0.2;">💧</div>
+
+    <div class="card">
+        <h1>
+            <span>💧</span> Путешествие капельки
+        </h1>
+        <div class="sub">
+            🌍 Круговорот воды в природе
+        </div>
+
+        <!-- 4 шага — просто и ярко -->
+        <div class="steps">
+            <div class="step-item" style="background: #e1f5fe;">
+                <div class="emoji-big">☀️🌊</div>
+                <div class="step-title">Испарение</div>
+                <p>Солнышко греет — капелька становится паром и поднимается вверх!</p>
+            </div>
+            <div class="step-item" style="background: #e0f7fa;">
+                <div class="emoji-big">☁️</div>
+                <div class="step-title">Облако</div>
+                <p>Высоко-высоко пар остывает и превращается в маленькие капельки — облако.</p>
+            </div>
+            <div class="step-item" style="background: #b2ebf2;">
+                <div class="emoji-big">🌧️💧</div>
+                <div class="step-title">Осадки</div>
+                <p>Капелек много, им тяжело — они падают обратно дождём!</p>
+            </div>
+            <div class="step-item" style="background: #b2dfdb;">
+                <div class="emoji-big">🏞️🌎</div>
+                <div class="step-title">Сбор</div>
+                <p>Ручьи, реки, озёра… Капелька снова в воде, чтобы повторить путь.</p>
+            </div>
+        </div>
+
+        <!-- Интересный факт — акцент внимания -->
+        <div class="fact-box">
+            <span>🧪🔍</span>
+            Знаешь ли ты? Вода на Земле та же самая, что была у динозавров!
+            Мы пьём ту же воду, которую пили они 🦕💧
+        </div>
+
+        <!-- Игровая кнопка и счётчик капелек (для интерактива) -->
+        <div class="footer">
+            <p>💦 Сегодня дождик полил <span id="countDisplay">5</span> цветочков!</p>
+            <button class="btn" id="rainBtn">🌧️ Полить ещё!</button>
+        </div>
+    </div>
+
+    <script>
+        // Супер-простой интерактив за 1 минуту
+        let count = 5;
+        const countSpan = document.getElementById('countDisplay');
+        const btn = document.getElementById('rainBtn');
+
+        btn.addEventListener('click', function() {
+            count += 1;
+            countSpan.textContent = count;
+            // маленькая радость — меняем текст кнопки на секунду
+            btn.textContent = '💧 Кап-кап!';
+            setTimeout(() => {
+                btn.textContent = '🌧️ Полить ещё!';
+            }, 300);
+        });
+    </script>
+
+    <!-- пояснение: всё готово для урока — ярко, просто, быстро -->
+</body>
+</html>
